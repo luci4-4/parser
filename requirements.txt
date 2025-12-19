@@ -1,0 +1,6 @@
+aiohttp==3.9.5
+beautifulsoup4==4.12.3
+lxml==5.2.1
+python-dateutil==2.8.2
+bleach==6.1.0
+playwright==1.56.0
