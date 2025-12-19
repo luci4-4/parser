@@ -193,7 +193,7 @@ async def main() -> None:
     # Семафор ограничивает количество одновременных HTTP-соединений
     semaphore = asyncio.Semaphore(GLOBAL_CONCURRENCY)
 
-    # Список всех доступных парсеров (раскомментируйте нужные)
+    # Список всех доступных парсеров 
     parsers: List[BaseSiteParser] = [
         RiaParser(semaphore),           # RIA Новости (федеральный)
         LentaParser(semaphore),         # Лента.ру (федеральное)
